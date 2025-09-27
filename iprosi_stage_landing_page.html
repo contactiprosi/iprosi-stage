@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulaire Stage IPROSI</title>
+  <style>
+    body {font-family: Arial, sans-serif; background: #f4f6f8; margin: 0; padding: 24px;}
+    .container {max-width: 700px; margin: 30px auto; background: #fff; border-radius: 10px; padding: 20px; box-shadow: 0 4px 12px rgba(0,0,0,0.1);}
+    h1 {text-align: center; color: #0f172a; margin-bottom: 10px;}
+    p {text-align: center; color: #475569; margin-bottom: 20px;}
+    label {display: block; margin-top: 12px; font-weight: 600;}
+    input, select, textarea {width: 100%; padding: 10px; margin-top: 6px; border: 1px solid #ccc; border-radius: 6px; box-sizing: border-box; font-size: 14px;}
+    textarea {min-height: 80px;}
+    button {margin-top: 20px; width: 100%; padding: 12px; border: none; background: #0b73d1; color: #fff; font-weight: 700; border-radius: 6px; cursor: pointer;}
+    .note {font-size: 13px; color: #64748b; margin-top: 12px;}
+    a.download-btn {display:block; margin-top: 14px; text-align: center; text-decoration: none; background: #0b73d1; color: #fff; padding: 10px; border-radius: 6px; font-weight: 700;}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Formulaire de Stage – IPROSI</h1>
+    <p>Remplissez ce formulaire pour manifester votre intérêt pour le stage offert via le partenariat IPROSI.</p>
+
+    <a href="Formulaire_Stage_IPROSI.html" download class="download-btn">Télécharger ce formulaire</a>
+
+    <form method="POST" action="https://formspree.io/f/INSERT_YOUR_FORM_ID">
+      <label for="nom">Nom complet *</label>
+      <input type="text" id="nom" name="nom" required>
+
+      <label for="email">Email *</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="telephone">Téléphone *</label>
+      <input type="tel" id="telephone" name="telephone" required>
+
+      <label for="universite">Université / École *</label>
+      <input type="text" id="universite" name="universite" required>
+
+      <label for="filiere">Filière / Niveau d'études *</label>
+      <input type="text" id="filiere" name="filiere" required>
+
+      <label for="domaine">Domaine de stage souhaité *</label>
+      <select id="domaine" name="domaine" required>
+        <option value="">-- Sélectionnez --</option>
+        <option>Marketing</option>
+        <option>IT / Informatique</option>
+        <option>Communication</option>
+        <option>Gestion de projet</option>
+        <option>Design / UX</option>
+        <option>Autre</option>
+      </select>
+
+      <label for="motivation">Pourquoi ce stage vous intéresse ? *</label>
+      <textarea id="motivation" name="motivation" required></textarea>
+
+      <label for="date_debut">Date de début souhaitée *</label>
+      <input type="date" id="date_debut" name="date_debut" required>
+
+      <label for="duree">Durée du stage (mois) *</label>
+      <input type="number" id="duree" name="duree" min="1" max="12" required>
+
+      <button type="submit">Envoyer</button>
+
+      <p class="note">Si vous ne pouvez pas utiliser le formulaire en ligne, envoyez vos informations par email à <strong>stages@iprosi.online</strong> avec en objet « Candidature stage – [Votre nom] ».</p>
+    </form>
+  </div>
+</body>
+</html>
